@@ -1,4 +1,4 @@
-# Library Loan Management (SQLite)
+# Library Lending CLI (SQLite)
 
 [![Tests](https://img.shields.io/github/actions/workflow/status/cihat-kose/library-lending-sqlite-cli/tests.yml?style=for-the-badge&label=CI%20Tests&logo=github)](https://github.com/cihat-kose/library-lending-sqlite-cli/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -16,7 +16,7 @@ a database that initializes itself on first run.
 
 ## Related implementation
 
-[`library-lending-cli`](https://github.com/cihat-kose/library-lending-cli) implements the same core book-lending workflow with MySQL. This project uses local SQLite and needs no database server; the MySQL project demonstrates a server-backed database setup. They are independent applications with different schemas, setup instructions and dependencies.
+[`library-lending-mysql-cli`](https://github.com/cihat-kose/library-lending-mysql-cli) implements the same core book-lending workflow with MySQL. This project uses local SQLite and needs no database server; the MySQL project demonstrates a server-backed database setup. They are independent applications with different schemas, setup instructions and dependencies.
 
 ## Features
 
