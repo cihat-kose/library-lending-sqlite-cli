@@ -14,6 +14,10 @@ This project demonstrates a small, dependency-light Python application with
 input validation, parameterized SQL, transaction handling, automated tests and
 a database that initializes itself on first run.
 
+## Related implementation
+
+[`library-lending-cli`](https://github.com/cihat-kose/library-lending-cli) implements the same core book-lending workflow with MySQL. This project uses local SQLite and needs no database server; the MySQL project demonstrates a server-backed database setup. They are independent applications with different schemas, setup instructions and dependencies.
+
 ## Features
 
 - List books or search titles and authors.
