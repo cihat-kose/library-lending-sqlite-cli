@@ -1,4 +1,4 @@
-# Library Loan Management
+# Library Loan Management (SQLite)
 
 [![Tests](https://img.shields.io/github/actions/workflow/status/cihat-kose/library-loan-management/tests.yml?style=for-the-badge&label=CI%20Tests&logo=github)](https://github.com/cihat-kose/library-loan-management/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
