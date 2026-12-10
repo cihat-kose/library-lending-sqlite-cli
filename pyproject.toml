@@ -11,9 +11,9 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/cihat-kose/library-loan-management"
-Repository = "https://github.com/cihat-kose/library-loan-management"
-Issues = "https://github.com/cihat-kose/library-loan-management/issues"
+Homepage = "https://github.com/cihat-kose/library-lending-sqlite-cli"
+Repository = "https://github.com/cihat-kose/library-lending-sqlite-cli"
+Issues = "https://github.com/cihat-kose/library-lending-sqlite-cli/issues"
 
 [project.scripts]
 library-loans = "library_loans.cli:main"
